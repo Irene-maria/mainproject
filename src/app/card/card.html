@@ -1,0 +1,29 @@
+<!-- <div class="cards-row">
+<div class="card" style="width: 18rem;" *ngFor="let item of repeat; let i = index">
+  <img src="https://4kwallpapers.com/images/wallpapers/success-meme-cute-1920x1080-18093.jpg" class="card-img-top" alt="...">
+  <div class="card-body">  
+    
+    <h5 class="card-title">Baby</h5>
+    <p class="card-text">hmmmmphhhhhh.</p>
+    <a href="#" class="btn btn-primary">go away</a>
+  </div>
+</div></div>
+ -->
+
+<div class="card-container">
+  @if (products.length === 0) {
+  <div style="text-align: center; width: 100%; padding: 50px;">
+    <h2>Loading Products...</h2>
+    <p>Please wait while we fetch the latest items.</p>
+  </div>
+  } @else {
+  @for (item of products; track item.id) {
+  <div class="card">
+    <img [src]="item.thumbnail" alt="products image" class="product.img">
+    <h3>{{item.title}}</h3>
+    <p>${{item.price}}</p>
+    <a [routerLink]="['/single-lsit-view', item.id]">View Details</a>
+  </div>
+  }
+  }
+</div>

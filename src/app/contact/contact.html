@@ -1,0 +1,20 @@
+<div class="contact-container">
+    <div class="contact-info">
+        <h1>Contact Us</h1>
+        <p><strong>Company Name:</strong> Blinkit</p>
+        <p><strong>Email:</strong> blinkit@gmail.com</p>
+        <p><strong>Phone Number:</strong> 9633701940</p>
+    </div>
+
+    <div class="feedback-form">
+        <h2>We value your feedback</h2>
+        <form (submit)="submitFeedback($event)">
+            <div class="form-group">
+                <label for="feedback">Your Feedback:</label>
+                <textarea id="feedback" name="feedback" rows="4" placeholder="Write your feedback here..."
+                    required></textarea>
+            </div>
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </div>
+</div>

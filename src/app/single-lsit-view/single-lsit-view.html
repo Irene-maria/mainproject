@@ -1,0 +1,10 @@
+<div class="card-container">
+    <div class="card product-detail-card">
+        <img [src]="singleproduct?.thumbnail" alt="product image" class="product-img" height="300" />
+        <h2 class="product-title">{{singleproduct?.title}}</h2>
+        <p class="product-description">{{singleproduct?.description}}</p>
+        <p class="product-price">Price: ${{singleproduct?.price}}</p>
+        <p class="product-rating">Rating: {{singleproduct?.rating}} / 5</p>
+        <p class="product-brand">Brand: {{singleproduct?.brand}}</p>
+    </div>
+</div>

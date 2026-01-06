@@ -1,0 +1,75 @@
+<div class="home-container">
+
+    <!-- Carousel -->
+    <div id="carouselExampleAutoplaying" class="carousel slide home-carousel" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1920&q=80"
+                    class="d-block w-100" alt="Fashion and Style">
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=1920&q=80"
+                    class="d-block w-100" alt="Modern Clothing Store">
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1920&q=80"
+                    class="d-block w-100" alt="Boutique Shop Interior">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- Description Paragraph -->
+    <div class="content-section">
+        <h2>Welcome to MYSTORE</h2>
+        <p>
+            At MYSTORE, we are dedicated to bringing you the finest selection of quality products at prices you'll love.
+            Whether you're looking for the latest trends, everyday essentials, or unique gifts, our curated collection
+            has something for everyone. We pride ourselves on fast shipping, exceptional customer service,
+            and a seamless shopping experience. Explore our catalog today and discover why thousands of customers
+            trust us for their shopping needs.
+        </p>
+        <a [routerLink]="['/pro']" class="cta-button">Shop Now</a>
+    </div>
+
+    <!-- Company Values -->
+    <div class="features-section">
+        <h2 class="section-title">Who We Are</h2>
+        <div class="features-grid">
+            <!-- Card 1 -->
+            <div class="feature-card">
+                <div class="card-content">
+                    <h3>Our Mission</h3>
+                    <p>To provide high-quality fashion and lifestyle products that empower our customers to express
+                        their unique style with confidence.</p>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="feature-card">
+                <div class="card-content">
+                    <h3>Our Vision</h3>
+                    <p>To become the global leader in sustainable and innovative e-commerce, setting new standards for
+                        customer satisfaction and style.</p>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="feature-card">
+                <div class="card-content">
+                    <h3>Our Achievements</h3>
+                    <p>Over 1 million happy customers served worldwide, rated #1 for customer service in 2024, and
+                        winner of the Best E-Shop Award.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>

@@ -1,0 +1,45 @@
+<!-- <h2>{{collegename}}</h2>
+<h2>{{person.name}}</h2>
+<h2>{{person.email}}</h2>
+<h2>{{person.contact}}</h2> -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm" style="padding: 1rem 2rem;">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" [routerLink]="['/']" style="letter-spacing: 1px;">MYSTORE</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['/home']" routerLinkActive="active">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['/pro']" routerLinkActive="active">Product</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['/contact']" routerLinkActive="active">Contact</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search products..." aria-label="Search" />
+        <button class="btn btn-outline-light" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<router-outlet></router-outlet>
+<footer class="bg-dark text-white py-4 mt-auto">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div>
+      <h5 class="mb-1">MYSTORE Company</h5>
+      <p class="mb-1 small">© 2025 All rights reserved.</p>
+      <p class="mb-0 small">Contact: support@mystore.com</p>
+    </div>
+    <div>
+      <!-- Using a placeholder logo or icon if image fails, kept the image but styled better -->
+      <img src="https://www.shutterstock.com/image-vector/cat-vector-silhouette-cut-files-600nw-2473542911.jpg"
+        alt="Company Logo" style="height: 40px; border-radius: 50%;">
+    </div>
+  </div>
+</footer>
